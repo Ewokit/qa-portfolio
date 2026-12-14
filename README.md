@@ -39,4 +39,4 @@ Comprehensive QA documentation package for an in-app currency store and embedded
 ## 📫 Contact
 
 * **GitHub:** [@Ewokit](https://github.com/Ewokit)
-* **LinkedIn / Email:** *[Додай своє посилання на LinkedIn або пошту]*
+* **LinkedIn / Email:** *[Nikita Chystikov][https://www.linkedin.com/in/nikita-chystikov-b5a3a5264/]*
